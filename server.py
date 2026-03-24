@@ -1,6 +1,6 @@
 import socket
 import csv
-HOST = "10.105.109.155"
+HOST = "10.105.109.000"
 PORT = 5000
 
 server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
