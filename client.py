@@ -1,6 +1,6 @@
 import socket
 
-HOST = "10.105.109.155"  # Server IP
+HOST = "10.105.109.123"  # Server IP
 PORT = 5000
 
 client_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
